@@ -1,0 +1,17 @@
+node_modules/
+.venv-speech/
+.next/
+out/
+dist/
+coverage/
+.vercel/
+supabase/.temp/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
